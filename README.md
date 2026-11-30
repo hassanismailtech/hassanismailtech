@@ -11,6 +11,7 @@ My technical interests include backend systems, AI integration, data privacy, wo
 I founded Webibyte to provide practical digital solutions for businesses and organisations, and HIT² Lab as a developing hub for research, technical experimentation, and interdisciplinary innovation.
 
 Based in Lagos, Nigeria. Open to software development opportunities, research collaborations, and technical partnerships.
+
 ---
 
 ## Selected Work
