@@ -1,13 +1,16 @@
 # Hassan Ismail
 
-**Physician-technologist. Medical student building healthcare software for low-resource settings.**
+**Medical Student | Software Developer | Technology Entrepreneur**
 
 > A research-driven future neurosurgeon using software, data, and disciplined growth to build meaningful healthcare solutions.
 
-I am a 4th-year medical student at the Lagos State University College of Medicine (LASUCOM), currently on clinical rotations at LASUTH. I ship working software for problems I see on the wards and in the health system: unreliable connectivity, fragmented billing, unprotected patient data, and slow outbreak reporting. I am not interested in tutorial loops. I pick the problem, learn what the problem demands, and deploy.
+I am a clinical medical student at the Lagos State University College of Medicine (LASUCOM), working towards a career in neurosurgery while developing software and exploring the digital infrastructure that supports businesses, healthcare, and institutions.
 
-Based in Lagos, Nigeria. Open to collaborations in health tech, clinical informatics, and research.
+My technical interests include backend systems, AI integration, data privacy, workflow automation, and software designed for resource-constrained environments.
 
+I founded Webibyte to provide practical digital solutions for businesses and organisations, and HIT² Lab as a developing hub for research, technical experimentation, and interdisciplinary innovation.
+
+Based in Lagos, Nigeria. Open to software development opportunities, research collaborations, and technical partnerships.
 ---
 
 ## Selected Work
